@@ -1,0 +1,2 @@
+# This folder holds generated plot outputs (auto-created when notebook runs).
+# PNG files are excluded from git via .gitignore.
