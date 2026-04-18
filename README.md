@@ -1,10 +1,10 @@
 # Shape Over Clauses: EBM vs Tsetlin Machine for Financial Risk Classification
 
-> Comparing **Explainable Boosting Machines (EBM/GAM)** against **Tsetlin Machines (TM)** on real-world credit risk datasets — demonstrating EBM superiority in accuracy, interpretability, and scalability.
+> Comparing **Explainable Boosting Machines (EBM/GAM)** against **Tsetlin Machines (TM) ** on real-world credit risk datasets — demonstrating EBM superiority in accuracy, interpretability, and scalability.
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project extends the IEEE TEECCON 2024 paper *"Visualizing Machine Learning Models for Enhanced Financial Decision-Making and Risk Management"* by benchmarking the **Tsetlin Machine** against the **Explainable Boosting Machine** on two real-world financial datasets:
 
@@ -21,7 +21,7 @@ This project extends the IEEE TEECCON 2024 paper *"Visualizing Machine Learning 
 
 ---
 
-## 🗂️ Repository Structure
+##  Repository Structure
 
 ```
 shape-over-clauses/
@@ -59,7 +59,7 @@ shape-over-clauses/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Python 3.9 or higher
@@ -103,7 +103,7 @@ Or open in **Google Colab** (recommended for GPU acceleration):
 
 ---
 
-## 🚀 Usage Instructions
+##  Usage Instructions
 
 ### Running the Full Analysis
 
@@ -156,7 +156,7 @@ python -m pytest tests/
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 | Package | Version | Purpose |
 |---|---|---|
@@ -173,7 +173,7 @@ python -m pytest tests/
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 ### Explainable Boosting Machine (EBM)
 ```
@@ -191,7 +191,7 @@ f(x) = β₀ + Σᵢ fᵢ(xᵢ) + Σᵢ<ⱼ fᵢⱼ(xᵢ, xⱼ)
 
 ---
 
-## 📊 Results Summary
+##  Results Summary
 
 | Model | CC Accuracy | CC F1 | CC AUC |
 |---|---|---|---|
@@ -207,7 +207,7 @@ f(x) = β₀ + Σᵢ fᵢ(xᵢ) + Σᵢ<ⱼ fᵢⱼ(xᵢ, xⱼ)
 
 ---
 
-## 🔍 Feature Engineering
+##  Feature Engineering
 
 Beyond the 23 raw UCI features, the following are engineered:
 
@@ -225,7 +225,7 @@ Beyond the 23 raw UCI features, the following are engineered:
 
 ---
 
-## 📝 Citation
+##  Citation
 
 If you use this work, please cite:
 
